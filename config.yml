@@ -1,0 +1,56 @@
+watch_directories:
+  - "./watched"
+
+output_directory: "./sorted"
+
+organize:
+  enabled: true
+  rules:
+    images: [jpg, jpeg, png, gif, bmp, webp, svg, ico]
+    documents: [pdf, doc, docx, txt, odt, rtf, md]
+    spreadsheets: [xls, xlsx, csv, ods]
+    videos: [mp4, mov, avi, mkv, wmv, flv]
+    audio: [mp3, wav, flac, aac, ogg, m4a]
+    archives: [zip, tar, gz, rar, 7z]
+    code: [rb, py, js, ts, html, css, json, xml, yml, yaml, sh]
+    others: []
+
+rename:
+  enabled: true
+  add_timestamp: true
+  timestamp_format: "%Y%m%d_%H%M%S"
+  lowercase: true
+  replace_spaces_with: "_"
+  remove_special_characters: true
+  prefix: ""
+  suffix: ""
+
+duplicates:
+  enabled: true
+  action: "move"
+  duplicates_folder: "./sorted/Duplicates"
+
+compression:
+  enabled: true
+  threshold_mb: 10
+  format: "zip"
+  delete_original_after_compress: false
+
+logging:
+  enabled: true
+  log_directory: "./logs"
+  log_level: "info"
+  max_log_files: 30
+
+scheduling:
+  enabled: true
+  full_scan_cron: "0 2 * * *"
+  report_cron: "0 8 * * 1"
+
+notifications:
+  enabled: false
+  smtp_host: "smtp.gmail.com"
+  smtp_port: 587
+  email_from: "bot@example.com"
+  email_to: "you@example.com"
+  email_password: "your_app_password"

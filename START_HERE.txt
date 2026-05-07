@@ -1,0 +1,65 @@
+╔══════════════════════════════════════════════════════════════╗
+║                                                              ║
+║           📁 FILE AUTOMATION BOT - START HERE 📁             ║
+║                                                              ║
+╚══════════════════════════════════════════════════════════════╝
+
+✅ BOT IS CURRENTLY RUNNING!
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🚀 QUICK START
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+1. Drop any file in the "watched" folder
+2. Wait 2-3 seconds
+3. Find it organized in the "sorted" folder!
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+⚙️ COMMANDS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Start bot:     ruby bot_standalone.rb
+Stop bot:      Press Ctrl+C
+Dry run:       ruby bot_standalone.rb --dry-run
+Help:          ruby bot_standalone.rb --help
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📂 FOLDERS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+watched/       ← Drop files here
+sorted/        ← Organized files appear here
+logs/          ← Activity logs
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📖 FILES
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+bot_standalone.rb    ← Main bot file
+config.yml           ← Settings
+README.md            ← Full documentation
+RUNNING.md           ← Usage guide
+STATUS.txt           ← Current status
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+✨ WHAT IT DOES
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+✓ Watches for new files
+✓ Detects duplicates
+✓ Renames intelligently
+✓ Organizes by type
+✓ Logs everything
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🎯 TRY IT NOW!
+
+Copy any file to "watched/" and watch the magic happen! ✨
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
