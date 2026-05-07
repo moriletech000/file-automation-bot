@@ -2,7 +2,7 @@
 
 A simple Ruby bot that automatically organizes, renames, and deduplicates files in real-time.
 
-## 🚀 Quick Start
+## Quick Start
 
 ### Run the Bot
 ```bash
@@ -12,7 +12,7 @@ ruby bot_standalone.rb
 ### Stop the Bot
 Press `Ctrl+C`
 
-## 📂 How It Works
+## How It Works
 
 1. **Drop files** in the `watched/` folder
 2. **Wait 2-3 seconds**
@@ -22,7 +22,7 @@ Press `Ctrl+C`
    - Organized by type into `sorted/` subfolders
    - Logged
 
-## 📁 File Categories
+## File Categories
 
 Files are sorted into these folders:
 
@@ -35,7 +35,7 @@ Files are sorted into these folders:
 - **Code/** - rb, py, js, ts, html, css, json, xml, yml, yaml, sh
 - **Others/** - everything else
 
-## ⚙️ Commands
+## Commands
 
 ```bash
 # Start the bot
@@ -51,7 +51,7 @@ ruby bot_standalone.rb --scan
 ruby bot_standalone.rb --help
 ```
 
-## 🎨 Example
+## Example
 
 **Before:**
 ```
@@ -72,7 +72,7 @@ sorted/
     videofile_20260507_143024.mp4
 ```
 
-## ⚙️ Configuration
+## Configuration
 
 Edit `config.yml` to customize:
 
@@ -101,11 +101,11 @@ duplicates:
   duplicates_folder: "./sorted/Duplicates"
 ```
 
-## 📊 Logs
+## Logs
 
 Activity logs are saved in `logs/bot_YYYY-MM-DD.log`
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### Permission Errors
 If you see "Permission denied" errors:
@@ -120,14 +120,14 @@ If you see "Permission denied" errors:
 - Wait 2-3 seconds (polling interval)
 - Check logs for errors
 
-## 📖 Documentation
+## Documentation
 
 - **STATUS.txt** - Current bot status
 - **RUNNING.md** - Detailed usage guide
 - **FIXES_APPLIED.md** - Recent improvements
 - **config.yml** - Configuration options
 
-## 🎯 Project Structure
+## Project Structure
 
 ```
 file-automation-bot/
@@ -143,22 +143,22 @@ file-automation-bot/
 └── logs/                # Activity logs
 ```
 
-## ✨ Features
+## Features
 
-✅ Real-time file watching (polling-based)  
-✅ Smart organization by file type  
-✅ Intelligent renaming  
-✅ Duplicate detection (MD5)  
-✅ Comprehensive logging  
-✅ Dry-run mode  
-✅ Graceful error handling  
-✅ No external dependencies (pure Ruby)
+Real-time file watching (polling-based)  
+Smart organization by file type  
+Intelligent renaming  
+Duplicate detection (MD5)  
+Comprehensive logging  
+Dry-run mode  
+Graceful error handling  
+No external dependencies (pure Ruby)
 
-## 📝 Requirements
+## Requirements
 
 - Ruby 3.0 or higher
 - No external gems required!
 
-## 🎉 That's It!
+## That's It!
 
 Just run `ruby bot_standalone.rb` and start dropping files in the `watched/` folder!
