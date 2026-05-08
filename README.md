@@ -131,16 +131,16 @@ If you see "Permission denied" errors:
 
 ```
 file-automation-bot/
-├── bot_standalone.rb    # Main bot (run this!)
-├── config.yml           # Configuration
-├── README.md            # This file
-├── watched/             # Drop files here
-├── sorted/              # Organized files
-│   ├── Images/
-│   ├── Documents/
-│   ├── Videos/
-│   └── ...
-└── logs/                # Activity logs
+ bot_standalone.rb    # Main bot (run this!)
+ config.yml           # Configuration
+ README.md            # This file
+ watched/             # Drop files here
+ sorted/              # Organized files
+    Images/
+    Documents/
+    Videos/
+    ...
+ logs/                # Activity logs
 ```
 
 ## Features
